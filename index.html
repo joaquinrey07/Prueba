@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Municipal</title>
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<body>
+    <div class="container mt-4">
+        <h1 class="text-center mb-4">Portal Municipal</h1>
+
+        <!-- PARTE TESORERÍA -->
+        <div class="card mb-4 p-3">
+            <h3>Pago de Permisos <i class="bi bi-currency-dollar fs-4"></i></h3>
+            <input type="number" id="monto" class="form-control mb-2" placeholder="Ingrese monto">
+            <button class="btn btn-primary" onclick="calcularPago()">Calcular</button>
+            <p id="resultadoTesoreria" class="mt-2"></p>
+        </div>
+
+        <!-- PARTE SALUD -->
+        <div class="card mb-4 p-3">
+            <h3>Fila de Vacunación <i class="bi bi-heart-pulse fs-4"></i></h3>
+            <input type="text" id="nombre" class="form-control mb-2" placeholder="Ingrese nombre">
+            <button class="btn btn-success" onclick="agregarNormal()">Normal</button>
+            <button class="btn btn-danger" onclick="agregarUrgente()">Urgencia</button>
+            <ul id="lista" class="mt-2"></ul>
+        </div>
+
+        <!-- PARTE SUBSIDIOS -->
+        <div class="card mb-4 p-3">
+            <h3>Buscador de Beneficiarios <i class="bi bi-currency-bitcoin fs-4"></i></h3>
+            <input type="text" id="buscar" class="form-control mb-2" placeholder="Ingrese nombre">
+            <button class="btn btn-warning" onclick="verificar()">Buscar</button>
+            <p id="resultadoBusqueda" class="mt-2"></p>
+        </div>
+    </div>
+
+
+    <script src="static/js/script.js"></script>
+</body>
+
+</html>
